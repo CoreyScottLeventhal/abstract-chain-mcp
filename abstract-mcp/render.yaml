@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: abstract-chain-mcp
+    runtime: docker
+    plan: free
+    envVars:
+      - key: ETHERSCAN_API_KEY
+        sync: false  # set this manually in the Render dashboard
+    healthCheckPath: /mcp
