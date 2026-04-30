@@ -7,4 +7,3 @@ services:
     envVars:
       - key: ETHERSCAN_API_KEY
         sync: false
-    healthCheckPath: /mcp
